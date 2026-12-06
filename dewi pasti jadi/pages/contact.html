@@ -1,0 +1,187 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Syarima Dewi binti Masduki">
+<title>Contact | Dewi's Little World</title>
+
+<link rel="stylesheet" href="../css/contact.css">
+</head>
+
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- HANGING LAMP: press the little ball to turn it on and off -->
+<div class="lamp">
+  <div class="wire"></div>
+  <div class="shade"></div>
+  <div class="bulb"></div>
+  <div class="beam"></div>
+  <button class="pull" id="lampBtn" type="button" onclick="toggleLamp()" aria-label="Turn the lamp on"></button>
+  <p class="hint" id="hint">pull to turn on 💡</p>
+</div>
+
+<header>
+  <span class="cloud c1">☁️</span>
+  <span class="cloud c2">☁️</span>
+  <h1>🍒 Dewi's Little World</h1><br>
+  <span class="tag">My journey, my experiences, my story.</span>
+</header>
+
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="biodata.html">Biodata</a>
+  <a href="education.html">Education</a>
+  <a href="experience.html">Experience</a>
+  <a href="skills.html">Skills</a>
+  <a href="achievements.html">Achievements</a>
+  <a href="favourites.html">Favourites</a>
+  <a href="hobby.html">Hobby</a>
+  <a href="family.html">Family</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html" class="on">Contact</a>
+</nav>
+
+<div class="ticker"><span>✨ Welcome to my little corner of the internet ✨ stories, memories and dreams ✨</span></div>
+
+<!-- ACCESSIBILITY BUTTON: switches to a simple text-only look -->
+<div class="access">
+  <button class="btn" id="textBtn" type="button" onclick="toggleText()">♿ Text-only mode</button>
+</div>
+
+<main id="main">
+
+  <!-- CONTACT DETAILS -->
+  <section class="box" id="details">
+    <div class="inside">
+      <h2>Contact Me 💌 <span class="wave">👋</span></h2>
+
+      <!-- ANCHOR LINKS: they jump to the sections on this page -->
+      <ul class="chips">
+        <li><a href="#details">Contact details</a></li>
+        <li><a href="#message">Send a message</a></li>
+      </ul>
+
+      <p>
+        Hi! You can reach me here. I would love to <mark>hear from you</mark>.
+      </p>
+
+      <!-- TABLE with links inside -->
+      <div class="table-wrap">
+        <table>
+          <caption>How to reach me 🍫</caption>
+
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Details</th>
+              <th>Open it</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>📧 Email</td>
+              <td>syadewi6169@gmail.com</td>
+              <td><a href="mailto:syadewi6169@gmail.com">Send email</a></td>
+            </tr>
+            <tr>
+              <td>📸 Instagram</td>
+              <td>5yy4aa</td>
+              <td><a href="https://www.instagram.com/5yy4aa/" target="_blank" rel="noopener">Open Instagram ↗</a></td>
+            </tr>
+            <tr>
+              <td>📞 Phone</td>
+              <td>019-6170611</td>
+              <td><a href="tel:+60196170611">Call me</a></td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <td colspan="3">Say hi anytime! 🧸</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <div class="chocbar"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+      <h3>You can message me to:</h3>
+      <ul class="choco">
+        <li>Say hi 👋</li>
+        <li>Ask about my website</li>
+        <li>Ask about my <a href="experience.html">internship experience</a></li>
+        <li>Get to know me better in my <a href="biodata.html">biodata</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MESSAGE FORM -->
+  <section class="box" id="message">
+    <div class="inside">
+      <h2>Send me a message ✉️</h2>
+
+      <ol class="steps">
+        <li>Fill in your name and email.</li>
+        <li>Choose why you are writing.</li>
+        <li>Type your message and press send.</li>
+      </ol>
+
+      <form action="mailto:syadewi6169@gmail.com" method="post" enctype="text/plain" onsubmit="return thanks()">
+
+        <p>
+          <label>Name:<br>
+          <input type="text" name="name" required></label>
+        </p>
+
+        <p>
+          <label>Email:<br>
+          <input type="email" name="email" required></label>
+        </p>
+
+        <p>
+          <label>Why are you writing?<br>
+          <select name="reason">
+            <option value="hi">Just saying hi</option>
+            <option value="website">About my website</option>
+            <option value="experience">About my experience</option>
+            <option value="other">Something else</option>
+          </select></label>
+        </p>
+
+        <fieldset>
+          <legend>Reply to me by:</legend>
+          <label><input type="radio" name="reply" value="email" checked> Email</label>
+          <label><input type="radio" name="reply" value="instagram"> Instagram</label>
+          <label><input type="radio" name="reply" value="phone"> Phone</label>
+        </fieldset>
+
+        <p>
+          <label>Message:<br>
+          <textarea name="message" rows="5" required></textarea></label>
+        </p>
+
+        <button class="btn" type="submit">Send message 💌</button>
+        <button class="btn" type="reset">Clear</button>
+      </form>
+
+      <p><small>Your email app will open when you press send.</small></p>
+      <p><a href="#top">⬆ Back to top</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>🍒 This website is created and owned by <b>Syarima Dewi binti Masduki</b>, Diploma in Information Management, <abbr title="Universiti Teknologi MARA">UiTM</abbr>. Made for IMD318.</p>
+  
+  <p>Created: 2<sup>nd</sup> December 2026 | Last updated: 2<sup>nd</sup> December 2026</p>
+  <p>Contact: <a href="mailto:syadewi6169@gmail.com">syadewi6169@gmail.com</a> | <a href="sitemap.html">Site Map</a> | <a href="#top">Back to top ⬆</a></p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,187 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Syarima Dewi binti Masduki">
+<title>Gallery | Dewi's Little World</title>
+
+<link rel="stylesheet" href="../css/gallery.css">
+</head>
+
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <h1>🍒 Dewi's Little World</h1><br>
+  <span class="tag">My journey, my experiences, my story.</span>
+</header>
+
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="biodata.html">Biodata</a>
+  <a href="education.html">Education</a>
+  <a href="experience.html">Experience</a>
+  <a href="skills.html">Skills</a>
+  <a href="achievements.html">Achievements</a>
+  <a href="favourites.html">Favourites</a>
+  <a href="hobby.html">Hobby</a>
+  <a href="family.html">Family</a>
+  <a href="gallery.html" class="on">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="ticker"><span>✨ Welcome to my little corner of the internet ✨ stories, memories and dreams ✨</span></div>
+
+<!-- ACCESSIBILITY BUTTON: switches to a simple text-only look -->
+<div class="access">
+  <button class="btn" id="textBtn" type="button" onclick="toggleText()">♿ Text-only mode</button>
+</div>
+
+<main id="main">
+
+  <!-- TITLE CARD -->
+  <section class="card">
+    <h2>My Gallery <span class="flash">📸</span></h2>
+
+    <!-- ANCHOR LINKS: they jump to the sections on this page -->
+    <ul class="chips">
+      <li><a href="#board">The memory board</a></li>
+      <li><a href="#top">Back to top</a></li>
+    </ul>
+
+    <p>
+      I love <b class="red">making memories</b>, so I pinned my favourite ones on this board.
+      <mark><span id="numPhotos">0</span> photos</mark> and counting!
+    </p>
+
+    <h3>How to use the board:</h3>
+    <!-- ORDERED LIST -->
+    <ol class="stars">
+      <li>Look at the notes on the board.</li>
+      <li>Click a photo to see it bigger.</li>
+      <li>Press close to go back to the board.</li>
+    </ol>
+
+    <h3>What you will find here:</h3>
+    <!-- UNORDERED LIST with pin marker -->
+    <ul class="pin">
+      <li>Time with my family and friends</li>
+      <li>My cats</li>
+      <li>Little adventures</li>
+    </ul>
+  </section>
+
+  <!-- THE BOARD: 4 rows x 4 photos = 16 notes -->
+  <section class="board" id="board">
+    <span class="sparkle s1">✨</span>
+    <span class="sparkle s2">⭐</span>
+    <span class="sparkle s3">✨</span>
+
+    <div class="wall">
+
+      <!-- ROW 1 -->
+      <figure class="note">
+        <a href="../images/gallery1.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery1.jpg" alt="Gallery photo 1"></div></a>
+        <figcaption>Hey, my world. My princess & prince. Iloveyou both walupun mcm kopi&susu haha ♡</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery2.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery2.jpg" alt="Gallery photo 2"></div></a>
+        <figcaption>My sister and Umi kish kish shiom shiom before departing ✨</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery3.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery3.jpg" alt="Gallery photo 3"></div></a>
+        <figcaption>One & only anak manja bapak hihi ketepi semua harta atas nama adik ♡</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery4.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery4.jpg" alt="Gallery photo 4"></div></a>
+        <figcaption>Shemoll me ✨</figcaption>
+      </figure>
+
+      <!-- ROW 2 -->
+      <figure class="note">
+        <a href="../images/gallery5.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery5.jpg" alt="Gallery photo 5"></div></a>
+        <figcaption>My kind of fav people in uni. Thanks G! ♡</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery6.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery6.jpg" alt="Gallery photo 6"></div></a>
+        <figcaption>Maybe 1/4 my classmate i guess haha ✨</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery7.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery7.jpg" alt="Gallery photo 7"></div></a>
+        <figcaption>With inspired People at Uni, our KPP, DR. Fuzi ♡</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery8.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery8.jpg" alt="Gallery photo 8"></div></a>
+        <figcaption>My partner since 2024 ✨</figcaption>
+      </figure>
+
+      <!-- ROW 3 -->
+      <figure class="note">
+        <a href="../images/gallery9.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery9.jpg" alt="Gallery photo 9"></div></a>
+        <figcaption>My JaJa my kakak my adik my love my cinta my mine guehhhh. ILOVEU SAYANKKK ♡</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery10.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery10.jpg" alt="Gallery photo 10"></div></a>
+        <figcaption>My veryyy first friend at uni. Semoga awak cepat kaya kakpittt ✨</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery11.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery11.jpg" alt="Gallery photo 11"></div></a>
+        <figcaption>Hehe the sweetest soul I've ever known, Farahhh ♡</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery12.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery12.jpg" alt="Gallery photo 12"></div></a>
+        <figcaption>Tak banyak nak cakap about nuha ni, yang penting semoga cepat kaya boleh belanja macam macam untuk friend dia yang comel cantik dan baik hati ni hehe ✨</figcaption>
+      </figure>
+
+      <!-- ROW 4 -->
+      <figure class="note">
+        <a href="../images/gallery13.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery13.jpg" alt="Gallery photo 13"></div></a>
+        <figcaption>Meet my Umi & her adikk, my bibik novy yang gojesh yang skrg jadi sec mum hehe love you semuanyaa ♡</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery14.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery14.jpg" alt="Gallery photo 14"></div></a>
+        <figcaption>Hehe my kawan gaduh since i was kid i miss you umi love you tauuuu ✨</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery15.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery15.jpg" alt="Gallery photo 15"></div></a>
+        <figcaption>My babygirl honeybee my love cinta kangen semuanya sama kamu. Nantii kita jumpa semoga kita cepat kaya hehe ♡</figcaption>
+      </figure>
+      <figure class="note">
+        <a href="../images/gallery16.jpg" onclick="return openPhoto(this)"><div class="photo"><img src="../images/gallery16.jpg" alt="Gallery photo 16"></div></a>
+        <figcaption>Zahra, Karien & Dewi hehe ✨</figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+  <section class="card yel">
+    <p>
+      Want to know more about me? Read my <a href="biodata.html">Biodata</a>
+      or meet my <a href="family.html">Family</a>.
+    </p>
+    <p><a href="#top">⬆ Back to top</a></p>
+  </section>
+
+</main>
+
+<!-- BIG PHOTO WINDOW (opens when you click a photo) -->
+<div class="viewer" id="viewer" onclick="closePhoto()">
+  <div class="viewer-box">
+    <img id="bigImg" src="" alt="Big photo">
+    <p id="bigCap"></p>
+    <button class="btn" type="button">✕ Close</button>
+  </div>
+</div>
+
+<footer>
+  <p>🍒 This website is created and owned by <b>Syarima Dewi binti Masduki</b>, Diploma in Information Management, <abbr title="Universiti Teknologi MARA">UiTM</abbr>. Made for IMD318.</p>
+  
+  <p>Created: 2<sup>nd</sup> December 2026 | Last updated: 2<sup>nd</sup> December 2026</p>
+  <p>Contact: <a href="mailto:syadewi6169@gmail.com">syadewi6169@gmail.com</a> | <a href="sitemap.html">Site Map</a> | <a href="#top">Back to top ⬆</a></p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

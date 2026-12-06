@@ -1,0 +1,573 @@
+/* ===== DEWI'S LITTLE WORLD - CSS ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* polka-dot background */
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  line-height: 1.7;
+  color: #2b1b17;
+  background: #fff4e0 radial-gradient(rgba(230,57,70,.28) 18%, transparent 20%) 0 0 / 34px 34px;
+}
+
+a {
+  color: #e63946;
+  font-weight: 600;
+}
+
+/* candy-stripe header */
+header {
+  text-align: center;
+  padding: 34px 14px;
+  border-bottom: 4px solid #2b1b17;
+  background: repeating-linear-gradient(90deg, #e63946 0 30px, #fff4e0 30px 60px);
+}
+
+header h1 {
+  display: inline-block;
+  margin: 0;
+  padding: 8px 24px;
+  font-size: 2.4rem;
+  background: #ffd966;
+  border: 3px solid #2b1b17;
+  border-radius: 50px;
+  box-shadow: 5px 5px 0 #2b1b17;
+  transform: rotate(-2deg);
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 2px 16px;
+  background: #fff;
+  border: 2px solid #2b1b17;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* navigation */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  background: #2b1b17;
+}
+
+nav a {
+  padding: 6px 16px;
+  border-radius: 30px;
+  background: #fff4e0;
+  color: #2b1b17;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+nav a:hover,
+nav a.on {
+  background: #e63946;
+  color: #fff;
+}
+
+/* moving text */
+.ticker {
+  background: #ffd966;
+  border-top: 3px solid #2b1b17;
+  border-bottom: 3px solid #2b1b17;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 6px 0;
+  font-weight: 600;
+}
+
+.ticker span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: tick 24s linear infinite;
+}
+
+@keyframes tick {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 6px 16px 60px;
+}
+
+/* ===== CARDS ===== */
+.card {
+  position: relative;
+  background: #fff;
+  border: 3px solid #2b1b17;
+  border-radius: 20px;
+  box-shadow: 7px 7px 0 #2b1b17;
+  padding: 22px;
+  margin: 34px 0;
+}
+
+/* "paper" card with a piece of tape on top */
+.paper::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  width: 90px;
+  height: 26px;
+  margin-left: -45px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 2px dashed #9a8a80;
+  transform: rotate(-3deg);
+}
+
+/* yellow note with a pushpin */
+.pin {
+  background: #ffd966;
+  transform: rotate(-1.5deg);
+}
+
+.pin::before {
+  content: "📌";
+  position: absolute;
+  top: -16px;
+  left: 20px;
+  font-size: 1.8rem;
+}
+
+/* blue ticket card */
+.ticket {
+  background: #8ecae6;
+  border-style: dashed;
+  transform: rotate(1.5deg);
+}
+
+.ticket::before {
+  content: "🎀";
+  position: absolute;
+  top: -18px;
+  right: 20px;
+  font-size: 1.8rem;
+}
+
+h2 {
+  font-size: 1.9rem;
+  margin: 0 0 8px;
+}
+
+/* anchor links */
+ul.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+ul.chips a {
+  display: block;
+  padding: 2px 14px;
+  border: 2px solid #2b1b17;
+  border-radius: 20px;
+  background: #ffd966;
+  text-decoration: none;
+  color: #2b1b17;
+}
+
+mark {
+  background: #ffd966;
+  padding: 0 4px;
+}
+
+.red {
+  color: #e63946;
+  font-weight: 600;
+}
+
+pre {
+  background: #2b1b17;
+  color: #ffd966;
+  padding: 14px;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+/* twinkling stars */
+.sparkles {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.sparkles span {
+  display: inline-block;
+  font-size: 1.5rem;
+  margin: 0 8px;
+  animation: twinkle 1.6s infinite;
+}
+
+.sparkles span:nth-child(2) { animation-delay: 0.3s; }
+.sparkles span:nth-child(3) { animation-delay: 0.6s; }
+.sparkles span:nth-child(4) { animation-delay: 0.9s; }
+.sparkles span:nth-child(5) { animation-delay: 1.2s; }
+
+@keyframes twinkle {
+  50% {
+    transform: scale(1.5) rotate(20deg);
+    opacity: 0.4;
+  }
+}
+
+/* ===== TABLE ===== */
+.table-wrap {
+  border: 3px solid #2b1b17;
+  border-radius: 16px;
+  background: #fff;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: 10px;
+}
+
+th,
+td {
+  border: 2px solid #2b1b17;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background: #e63946;
+  color: #fff;
+}
+
+tbody tr:nth-child(even) td {
+  background: #fff4e0;
+}
+
+td.group {
+  background: #ffd966 !important;
+  font-weight: bold;
+  text-align: center;
+}
+
+tfoot td {
+  background: #ffd966;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* level labels */
+.lvl {
+  display: inline-block;
+  padding: 1px 10px;
+  border: 2px solid #2b1b17;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.vg {
+  background: #e63946;
+  color: #fff;
+}
+
+.g {
+  background: #8ecae6;
+}
+
+.b {
+  background: #ffd966;
+}
+
+/* progress bar */
+.bar {
+  height: 14px;
+  min-width: 110px;
+  background: #fff;
+  border: 2px solid #2b1b17;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: #e63946;
+  transition: width 1.5s;
+}
+
+/* ===== SOFT SKILLS: sticky notes ===== */
+ol.notes {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 28px 18px;
+  counter-reset: note;
+}
+
+ol.notes li {
+  position: relative;
+  counter-increment: note;
+  padding: 24px 12px 16px;
+  text-align: center;
+  font-weight: bold;
+  background: #ffd966;
+  border: 2px solid #2b1b17;
+  box-shadow: 3px 5px 0 rgba(43, 27, 23, 0.35);
+  transform: rotate(-2deg);
+  transition: 0.3s;
+}
+
+ol.notes li:nth-child(4n+2) {
+  background: #8ecae6;
+  transform: rotate(2deg);
+}
+
+ol.notes li:nth-child(4n+3) {
+  background: #ffb4a2;
+  transform: rotate(-1deg);
+}
+
+ol.notes li:nth-child(4n+4) {
+  background: #c7e9b0;
+  transform: rotate(3deg);
+}
+
+ol.notes li:hover {
+  transform: rotate(0) scale(1.08);
+  z-index: 2;
+}
+
+/* little tape on every note */
+ol.notes li::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 56px;
+  height: 20px;
+  margin-left: -28px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px dashed #9a8a80;
+  transform: rotate(-3deg);
+}
+
+/* note number */
+ol.notes li::after {
+  content: counter(note);
+  position: absolute;
+  top: 4px;
+  left: 8px;
+  font-size: 0.8rem;
+}
+
+/* strengths + languages */
+.two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+ul.star {
+  list-style: "\2B50  ";
+  padding-left: 28px;
+}
+
+ol.lang {
+  padding-left: 28px;
+}
+
+ul.star li,
+ol.lang li {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+/* buttons */
+.btn {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #e63946;
+  color: #fff;
+  border: 3px solid #2b1b17;
+  border-radius: 40px;
+  box-shadow: 4px 4px 0 #2b1b17;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.access {
+  text-align: center;
+  padding: 14px 10px 0;
+}
+
+/* ===== CUTE CATS ===== */
+/* a cat that walks across the bottom of the screen */
+.walker {
+  position: fixed;
+  bottom: 4px;
+  left: -80px;
+  font-size: 2.2rem;
+  z-index: 20;
+  pointer-events: none;
+  animation: cross 20s linear infinite;
+}
+
+.walker span {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+@keyframes cross {
+  to {
+    left: 110%;
+  }
+}
+
+/* a cat that sits on the side - click it! */
+.cat-box {
+  position: fixed;
+  right: 12px;
+  bottom: 50px;
+  width: 130px;
+  text-align: center;
+  z-index: 20;
+}
+
+.bubble {
+  margin-bottom: 6px;
+  padding: 4px 8px;
+  background: #fff;
+  border: 3px solid #2b1b17;
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 #2b1b17;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.cat {
+  display: inline-block;
+  font-size: 3rem;
+  cursor: pointer;
+  animation: bounce 1.6s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+footer {
+  background: #2b1b17;
+  color: #fff4e0;
+  text-align: center;
+  padding: 26px 14px;
+  border-top: 6px double #ffd966;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #ffd966;
+}
+
+/* hidden "skip to content" link */
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  left: 8px;
+  top: 8px;
+  background: #fff;
+  padding: 6px;
+}
+
+/* TEXT-ONLY MODE (turned on by the button) */
+body.textonly {
+  background: #fff;
+  color: #000;
+  font-size: 1.15rem;
+}
+
+body.textonly header {
+  background: #fff;
+}
+
+body.textonly header h1,
+body.textonly .tag {
+  transform: none;
+  box-shadow: none;
+}
+
+body.textonly .ticker,
+body.textonly .sparkles,
+body.textonly .walker,
+body.textonly .cat-box {
+  display: none;
+}
+
+body.textonly .card {
+  background: #fff;
+  box-shadow: none;
+  border: 2px solid #000;
+  transform: none;
+}
+
+body.textonly .card::before,
+body.textonly ol.notes li::before {
+  display: none;
+}
+
+body.textonly ol.notes li {
+  background: #fff;
+  box-shadow: none;
+  transform: none;
+}
+
+/* phone screens */
+@media (max-width: 600px) {
+  main {
+    padding: 6px 10px 60px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  header h1 {
+    font-size: 1.7rem;
+  }
+
+  .cat-box {
+    width: 100px;
+  }
+
+  .cat {
+    font-size: 2.2rem;
+  }
+}

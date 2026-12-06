@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Syarima Dewi binti Masduki">
+<title>My Favourites | Dewi's Little World</title>
+
+<link rel="stylesheet" href="../css/favourites.css">
+</head>
+
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- hearts floating up the screen -->
+<div class="hearts">
+  <span>💗</span><span>🤍</span><span>💕</span><span>💗</span><span>🤍</span>
+</div>
+
+<!-- cute things that move on the side -->
+<div class="decoration d1">🌷</div>
+<div class="decoration d2">🦋</div>
+<div class="decoration d3">✨</div>
+<div class="decoration d4">🐱</div>
+
+<header>
+  <h1>🍒 Dewi's Little World</h1><br>
+  <span class="tag">My journey, my experiences, my story.</span>
+</header>
+
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="biodata.html">Biodata</a>
+  <a href="education.html">Education</a>
+  <a href="experience.html">Experience</a>
+  <a href="skills.html">Skills</a>
+  <a href="achievements.html">Achievements</a>
+  <a href="favourites.html" class="on">Favourites</a>
+  <a href="hobby.html">Hobby</a>
+  <a href="family.html">Family</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="ticker"><span>✨ Welcome to my little corner of the internet ✨ stories, memories and dreams ✨</span></div>
+
+<!-- ACCESSIBILITY BUTTON: switches to a simple text-only look -->
+<div class="access">
+  <button class="btn" id="textBtn" type="button" onclick="toggleText()">♿ Text-only mode</button>
+</div>
+
+<main id="main">
+
+  <!-- INTRO CARD -->
+  <section class="card center">
+    <h2>My Favourites ♡</h2>
+    <p>A little collection of things that make me <b class="red">happy</b>. <mark>Open my letter</mark> to see them!</p>
+
+    <!-- ORDERED LIST -->
+    <ol class="stars">
+      <li>Tap the envelope or the button.</li>
+      <li>Wait for the little heart to open.</li>
+      <li>Read my favourite things.</li>
+    </ol>
+  </section>
+
+  <!-- THE LETTER -->
+  <section class="frame">
+    <div class="inside">
+
+      <h3 class="script" style="font-size: 2rem;">A Little Letter About Me 💌</h3>
+      <p>There are little things in life that make me smile.</p>
+      <p>Would you like to discover mine?</p>
+
+      <div class="envelope" id="envelope" onclick="openLetter()">
+        <div class="flap"></div>
+        <div class="seal">♡</div>
+      </div>
+
+      <button class="btn" id="openBtn" type="button" onclick="openLetter()">Open My Letter ♡</button>
+
+      <div class="letter-content" id="letter">
+
+        <h2 class="script">My Favourite Things</h2>
+        <p>A little piece of me, wrapped in love and happiness ♡</p>
+
+        <div class="fav-grid">
+
+          <div class="fav-card">
+            <div class="fav-icon">🎀</div>
+            <h4>Favourite Colour</h4>
+            <p>Pink, always pink!</p>
+          </div>
+
+          <div class="fav-card">
+            <div class="fav-icon">🍜</div>
+            <h4>Favourite Food</h4>
+            <p>Nak Nak</p>
+          </div>
+
+          <div class="fav-card">
+            <div class="fav-icon">🍫</div>
+            <h4>Favourite Dessert</h4>
+            <p>Chocolate desserts, of course!</p>
+          </div>
+
+          <div class="fav-card">
+            <div class="fav-icon">🎵</div>
+            <h4>Favourite Song</h4>
+            <p><a href="https://www.youtube.com/results?search_query=Kahitna+Titik+Nadir" target="_blank" rel="noopener">Titik Nadir ↗</a></p>
+          </div>
+
+          <div class="fav-card">
+            <div class="fav-icon">🎬</div>
+            <h4>Favourite Movies</h4>
+            <ul class="movie">
+              <li>The Hobbit</li>
+              <li>Insidious</li>
+            </ul>
+          </div>
+
+          <div class="fav-card">
+            <div class="fav-icon">🕋</div>
+            <h4>Favourite Place</h4>
+            <p>Makkah &amp; Madinah</p>
+          </div>
+
+          <div class="fav-card">
+            <div class="fav-icon">🌷</div>
+            <h4>Favourite Flowers</h4>
+            <ul class="flower">
+              <li>Tulips</li>
+              <li>Lilies</li>
+            </ul>
+          </div>
+
+          <div class="fav-card">
+            <div class="fav-icon">🐱</div>
+            <h4>Favourite Animal</h4>
+            <p>Cats</p>
+          </div>
+
+          <div class="fav-card">
+            <div class="fav-icon">📖</div>
+            <h4>Favourite Book</h4>
+            <p>A book about life, human curiosity and the meaning of existence.</p>
+          </div>
+
+        </div>
+
+        <div class="quote">
+          <h3 class="script">My Favourite Quote ♡</h3>
+          “Love yourself before you love others.” ♡
+        </div>
+
+        <div class="closing">
+          <p>That's a little bit about me!</p>
+          <p>Thank you for opening my little letter. ♡</p>
+          <button class="btn" type="button" onclick="closeLetter()">Close My Letter</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <p class="center"><a href="#top">⬆ Back to top</a> | <a href="gallery.html">See my Gallery</a></p>
+
+</main>
+
+<footer>
+  <p>🍒 This website is created and owned by <b>Syarima Dewi binti Masduki</b>, Diploma in Information Management, <abbr title="Universiti Teknologi MARA">UiTM</abbr>. Made for IMD318.</p>
+ 
+  <p>Created: 2<sup>nd</sup> December 2026 | Last updated: 2<sup>nd</sup> December 2026</p>
+  <p>Contact: <a href="mailto:syadewi6169@gmail.com">syadewi6169@gmail.com</a> | <a href="sitemap.html">Site Map</a> | <a href="#top">Back to top ⬆</a></p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

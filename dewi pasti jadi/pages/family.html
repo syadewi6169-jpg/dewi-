@@ -1,0 +1,144 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Syarima Dewi binti Masduki">
+<title>Family | Dewi's Little World</title>
+
+<link rel="stylesheet" href="../css/family.css">
+</head>
+
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- hearts floating up the screen -->
+<div class="hearts">
+  <span>💗</span><span>🤍</span><span>💕</span><span>💗</span><span>🤍</span><span>💕</span>
+</div>
+
+<header>
+  <h1>🍒 Dewi's Little World</h1><br>
+  <span class="tag">My journey, my experiences, my story.</span>
+</header>
+
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="biodata.html">Biodata</a>
+  <a href="education.html">Education</a>
+  <a href="experience.html">Experience</a>
+  <a href="skills.html">Skills</a>
+  <a href="achievements.html">Achievements</a>
+  <a href="favourites.html">Favourites</a>
+  <a href="hobby.html">Hobby</a>
+  <a href="family.html" class="on">Family</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="ticker"><span>✨ Welcome to my little corner of the internet ✨ stories, memories and dreams ✨</span></div>
+
+<!-- ACCESSIBILITY BUTTON: switches to a simple text-only look -->
+<div class="access">
+  <button class="btn" id="textBtn" type="button" onclick="toggleText()">♿ Text-only mode</button>
+</div>
+
+<main id="main">
+
+  <!-- TITLE CARD -->
+  <section class="card">
+    <h2>My Family <span class="beat">❤️</span></h2>
+
+    <!-- ANCHOR LINKS: they jump to the sections on this page -->
+    <ul class="chips">
+      <li><a href="#members">Meet my family</a></li>
+      <li><a href="#moments">Happy moments</a></li>
+    </ul>
+
+    <p>
+      My family is something I <b class="red">cannot live without</b>.
+      I am the youngest daughter in my family. My mother passed away during Ramadan in 2025. Now, I live with my father and sister. Although our family has changed, we continue to support and care for one another. My family will always be an important part of my life.
+    </p>
+
+    <!-- 4 FAMILY BOXES: tap a box to send love -->
+    <div id="members">
+      <p><small>Tap a photo to send love ❤️ | Love sent to <b id="loveCount">0</b> of 4</small></p>
+
+      <div class="members">
+
+        <!-- FAMILY MEMBER 1 -->
+        <div class="polaroid" onclick="sendLove(this)">
+          <div class="photo"><img src="../images/bapak.jpg" alt="Family member 1"></div>
+          <h3 class="relation">My Father</h3>
+          <p class="name">Masduki Bin Markom</p>
+          <p class="desc">My father is an important figure in my life. I do love him so much and cannot live without him. I am grateful for his love and care. Please live longer Bapak. Adik love you so much!</p>
+        </div>
+
+        <!-- FAMILY MEMBER 2 -->
+        <div class="polaroid" onclick="sendLove(this)">
+          <div class="photo"><img src="../images/umsiee.jpg" alt="Family member 2"></div>
+          <h3 class="relation">My Mum</h3>
+          <p class="name">Kanariah Binti Sukidjo</p>
+          <p class="desc">Although she is no longer with us, her love and memories will always stay in my heart. I love you so much Umi, I hope we can reunite again in Jannah. I will always love you and missing you. I can cry typing whole notes while remembering you I hope you know that im good here together with Kakak & Bapak. Please accompany us whenever our times coming to see you soon</p>
+        </div>
+
+        <!-- FAMILY MEMBER 3 -->
+        <div class="polaroid" onclick="sendLove(this)">
+          <div class="photo"><img src="../images/kakak.jpg" alt="Family member 3"></div>
+          <h3 class="relation">My Sister</h3>
+          <p class="name">Maslia Dewi</p>
+          <p class="desc">There's so much to say and thanks her. I cant imagine my life without her. She's the greatest woman alive. To my sis,thank you for looking us and taking care of us, please live for your own life and do something that makes you happy. I hope this world be gentle to you and most important thing I hope your salary will be bigger and you can buy me whatever I ask you</p>
+        </div>
+
+        <!-- FAMILY MEMBER 4 -->
+        <div class="polaroid" onclick="sendLove(this)">
+          <div class="photo"><img src="../images/imut.jpg" alt="Family member 4"></div>
+          <h3 class="relation">Me</h3>
+          <p class="name">Syarima Dewi</p>
+          <p class="desc">Personally I dont know what to say about myself but I hope I can be someone that my family proud of and I will be able to repay everything they've done to me. Aamin InshaAllah pray for my rizq ya. Love xx</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="card yel">
+    <blockquote>
+      “My family is something I cannot live without.”
+      <br>— <b>Dewi</b>
+    </blockquote>
+  </section>
+
+  <!-- HAPPY MOMENTS: unordered list with heart marker -->
+  <section class="card sky" id="moments">
+    <h2>Happy Moments 💕</h2>
+    <p>My favourite days are those spent with my <mark>favourite people</mark>.</p>
+
+    <ul class="love">
+      <li>Spending my free time with my family and friends</li>
+      <li>Trying different kinds of food</li>
+      <li>Exploring new places and making memories</li>
+    </ul>
+
+    <p>
+      More memories are in my <a href="gallery.html">Gallery</a>.
+      Want to know more about me? Read my <a href="biodata.html">Biodata</a>.
+    </p>
+
+    <p><a href="#top">⬆ Back to top</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>🍒 This website is created and owned by <b>Syarima Dewi binti Masduki</b>, Diploma in Information Management, <abbr title="Universiti Teknologi MARA">UiTM</abbr>. Made for IMD318.</p>
+
+  <p>Created: 2<sup>nd</sup> December 2026 | Last updated: 2<sup>nd</sup> December 2026</p>
+  <p>Contact: <a href="mailto:syadewi6169@gmail.com">syadewi6169@gmail.com</a> | <a href="sitemap.html">Site Map</a> | <a href="#top">Back to top ⬆</a></p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

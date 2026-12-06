@@ -1,0 +1,219 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Syarima Dewi binti Masduki">
+<title>Achievements | Dewi's Little World</title>
+
+<link rel="stylesheet" href="../css/achievements.css">
+</head>
+
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <h1>🍒 Dewi's Little World</h1><br>
+  <span class="tag">My journey, my experiences, my story.</span>
+</header>
+
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="biodata.html">Biodata</a>
+  <a href="education.html">Education</a>
+  <a href="experience.html">Experience</a>
+  <a href="skills.html">Skills</a>
+  <a href="achievements.html" class="on">Achievements</a>
+  <a href="favourites.html">Favourites</a>
+  <a href="hobby.html">Hobby</a>
+  <a href="family.html">Family</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="ticker"><span>✨ Welcome to my little corner of the internet ✨ stories, memories and dreams ✨</span></div>
+
+<!-- ACCESSIBILITY BUTTON: switches to a simple text-only look -->
+<div class="access">
+  <button class="btn" id="textBtn" type="button" onclick="toggleText()">♿ Text-only mode</button>
+</div>
+
+<main id="main">
+  <div class="layout">
+
+    <!-- LEFT SIDE: all the content -->
+    <div class="content">
+
+      <!-- TITLE CARD -->
+      <section class="card">
+        <h2>My Achievements 🏆</h2>
+
+        <!-- ANCHOR LINKS: they jump to the sections on this page -->
+        <ul class="chips">
+          <li><a href="#trophies">Trophy shelf</a></li>
+          <li><a href="#primary">Primary school</a></li>
+          <li><a href="#secondary">Secondary school</a></li>
+          <li><a href="#university">University</a></li>
+          <li><a href="#table">Award table</a></li>
+        </ul>
+
+        <p>
+          From primary school to university, these are the
+          <b class="red">awards</b> and moments I am <u>proud</u> of.
+          <mark>Every little step counts!</mark>
+        </p>
+
+        <!-- ORDERED LIST -->
+        <ol class="stars">
+          <li>Primary School (2013–2018)</li>
+          <li>Secondary School (2019–2023)</li>
+          <li>University (2024–2026)</li>
+        </ol>
+
+        <!-- NUMBERS THAT COUNT UP (JavaScript) -->
+        <div class="stats">
+          <div class="stat"><span class="num" id="numAwards">0</span><br>achievements</div>
+          <div class="stat"><span class="num" id="numStages">0</span><br>stages</div>
+          <div class="stat"><span class="num" id="numYears">0</span><br>years in a row</div>
+        </div>
+
+        <button class="btn" type="button" onclick="celebrate()">🎉 Celebrate with me!</button>
+      </section>
+
+      <!-- TROPHY SHELF -->
+      <section class="card yel" id="trophies">
+        <h2>Trophy Shelf ✨</h2>
+        <div class="shelf">
+          <div class="trophy-item"><span class="icon">🏆</span><b>Dean's Award</b><br><small>UiTM</small></div>
+          <div class="trophy-item"><span class="icon">🏅</span><b>Sportswoman of the Year</b><br><small>2 years in a row</small></div>
+          <div class="trophy-item"><span class="icon">🎖️</span><b>Academic Excellence</b><br><small>Year 1 to Year 6</small></div>
+          <div class="trophy-item"><span class="icon">🥉</span><b>3<sup>rd</sup> Place</b><br><small>District level</small></div>
+          <div class="trophy-item"><span class="icon">⛳</span><b>5<sup>th</sup> Place Golf</b><br><small>State level</small></div>
+          <div class="trophy-item"><span class="icon">🌟</span><b>Excellent <abbr title="Sijil Pelajaran Malaysia">SPM</abbr></b><br><small>2023</small></div>
+        </div>
+      </section>
+
+      <!-- PRIMARY SCHOOL -->
+      <section class="card" id="primary">
+        <h2>Primary School 🎒 <sub>(2013–2018)</sub></h2>
+        <ul class="trophy">
+          <li>Received <b>Academic Excellence Awards</b> in Bahasa Melayu, English and Science from Year 1 to Year 6.</li>
+          <li>Served as a <b>School Prefect</b>.</li>
+          <li>Participated in <b>zone-level</b> athletics competitions.</li>
+          <li>Awarded <b>Sportswoman of the Year</b> for two consecutive years.</li>
+        </ul>
+      </section>
+
+      <!-- SECONDARY SCHOOL -->
+      <section class="card sky" id="secondary">
+        <h2>Secondary School ⛳ <sub>(2019–2023)</sub></h2>
+        <ul class="trophy">
+          <li>Lived in a <b>boarding school</b> from the age of 13.</li>
+          <li>Held several important <b>leadership positions</b> in school.</li>
+          <li>Actively participated in <b>golf</b> activities and competitions.</li>
+          <li>Represented the school in competitions up to the <b>state level</b>.</li>
+          <li>Achieved <b>3<sup>rd</sup> place</b> in a district-level competition.</li>
+          <li>Achieved <b>5<sup>th</sup> place</b> in a state-level golf competition.</li>
+          <li>Achieved excellent results in <abbr title="Sijil Pelajaran Malaysia">SPM</abbr>.</li>
+        </ul>
+      </section>
+
+      <!-- UNIVERSITY -->
+      <section class="card yel" id="university">
+        <h2>University 🎓 <sub>(2024–2026)</sub></h2>
+        <ul class="trophy">
+          <li>Received the <b>Dean’s Award</b> at <abbr title="Universiti Teknologi MARA">UiTM</abbr>.</li>
+          <li>Actively participated in university programmes and activities.</li>
+          <li>Gained experience through various academic and extracurricular activities.</li>
+        </ul>
+        <p>Read more about my studies: <a href="education.html">Education</a></p>
+      </section>
+
+      <!-- TABLE: rowspan, colspan and links inside -->
+      <section class="card" id="table">
+        <div class="table-wrap">
+          <table>
+            <caption>My award table 🏆 <sub>(7 achievements)</sub></caption>
+
+            <thead>
+              <tr>
+                <th>Stage</th>
+                <th>Award / Achievement</th>
+                <th>Given By</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <!-- the "Primary School" cell covers 3 rows (rowspan) -->
+              <tr>
+                <td class="stage" rowspan="3">🎒 Primary School<br>2013–2018</td>
+                <td>Academic Excellence Awards</td>
+                <td>Primary School</td>
+              </tr>
+              <tr>
+                <td>Sportswoman of the Year (2 consecutive years)</td>
+                <td>Primary School</td>
+              </tr>
+              <tr>
+                <td>Zone-Level Athletics Competition</td>
+                <td>School / Organiser</td>
+              </tr>
+
+              <tr>
+                <td class="stage" rowspan="3">⛳ Secondary School<br>2019–2023</td>
+                <td>3<sup>rd</sup> Place – District-Level Competition</td>
+                <td>Competition Organiser</td>
+              </tr>
+              <tr>
+                <td>5<sup>th</sup> Place – State-Level Golf Competition</td>
+                <td>Competition Organiser</td>
+              </tr>
+              <tr>
+                <td>Excellent <abbr title="Sijil Pelajaran Malaysia">SPM</abbr> Results (2023)</td>
+                <td><a href="https://www.moe.gov.my" target="_blank" rel="noopener">Ministry of Education ↗</a></td>
+              </tr>
+
+              <tr>
+                <td class="stage">🎓 University<br>2024–2026</td>
+                <td>Dean’s Award</td>
+                <td><a href="https://www.uitm.edu.my" target="_blank" rel="noopener">UiTM ↗</a></td>
+              </tr>
+            </tbody>
+
+            <tfoot>
+              <tr>
+                <td colspan="3">Keep chasing your dreams! 🏆</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+        <p><a href="#top">⬆ Back to top</a></p>
+      </section>
+
+    </div>
+
+    <!-- RIGHT SIDE: golf scene (made with emoji + CSS animation) -->
+    <aside class="scene">
+      <div class="big-trophy">🏆</div>
+      <div class="scene-cloud">☁️</div>
+      <div class="hill"></div>
+      <div class="golfer">🏌️‍♀️</div>
+      <div class="ball"></div>
+      <div class="flag">⛳</div>
+      <p class="scene-text">Hole in one! ⛳</p>
+    </aside>
+
+  </div>
+</main>
+
+<footer>
+  <p>🍒 This website is created and owned by <b>Syarima Dewi binti Masduki</b>, Diploma in Information Management, <abbr title="Universiti Teknologi MARA">UiTM</abbr>. Made for IMD318.</p>
+  
+  <p>Created: 2<sup>nd</sup> December 2026 | Last updated: 2<sup>nd</sup> December 2026</p>
+  <p>Contact: <a href="mailto:syadewi6169@gmail.com">syadewi6169@gmail.com</a> | <a href="sitemap.html">Site Map</a> | <a href="#top">Back to top ⬆</a></p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
